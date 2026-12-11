@@ -1,0 +1,13 @@
+module CronHuman
+  VERSION: String
+
+  class InvalidExpressionError < ArgumentError
+  end
+
+  def self.describe: (String expression, ?hour_format: :twenty_four | :twelve) -> String
+  def self.from_phrase: (String phrase) -> String
+  def self.next_runs: (String expression, ?count: Integer, ?from: Time) -> Array[Time]
+  def self.valid?: (String expression) -> bool
+  def self.matches?: (String expression, Time time) -> bool
+  def self.overlap?: (String first, String second) -> bool
+end

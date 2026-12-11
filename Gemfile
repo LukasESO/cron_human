@@ -1,0 +1,11 @@
+# frozen_string_literal: true
+
+source 'https://rubygems.org'
+
+gemspec
+
+group :development, :test do
+  gem 'minitest', '< 6'
+  gem 'rake'
+  gem 'rubocop'
+end

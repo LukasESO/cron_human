@@ -1,7 +1,6 @@
 # cron_human
 
 [![CI](https://github.com/LukasESO/cron_human/actions/workflows/ci.yml/badge.svg)](https://github.com/LukasESO/cron_human/actions/workflows/ci.yml)
-[![Gem Version](https://badge.fury.io/rb/cron_human.svg)](https://rubygems.org/gems/cron_human)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 Parse, validate, describe, compile, and schedule standard five-field Cron expressions with **no runtime dependencies**. Requires Ruby 3.1 or later.
@@ -9,8 +8,10 @@ Parse, validate, describe, compile, and schedule standard five-field Cron expres
 ## Installation
 
 ```ruby
-gem "cron_human"
+gem "cron_human", git: "https://github.com/LukasESO/cron_human", branch: "main"
 ```
+
+Then run `bundle install`.
 
 ## Examples
 
